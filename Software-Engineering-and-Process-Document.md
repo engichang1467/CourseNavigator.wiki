@@ -1,5 +1,3 @@
-# Software Engineering and Process Document
-
 Created by [Michael Chang](https://github.com/engichang1467) - mchang0926@gmail.com (main), mca183@sfu.ca (School)
 
 ## Table of Contents
